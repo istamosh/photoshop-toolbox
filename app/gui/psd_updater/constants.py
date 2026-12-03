@@ -41,5 +41,5 @@ class DateTimeFormats:
 
 class Secondhand:
     """Declaring the gap time between batch photos"""
-    MIN = 30
-    MAX = 120
+    MIN = 20
+    MAX = 35
