@@ -166,12 +166,6 @@
   district: Karawang
   province: Jabar
   company: Sarana Abadi Jaya Raya III
-- street: Jl Raya Jakarta-Bogor KM48
-  ward: Nanggewer
-  subdistrict: Cibinong
-  district: Kab Bogo
-  province: Jabar
-  company: Alfa Century
 - street: Galuh Mas Ruko Casabella No3
   ward: Sukaharja
   subdistrict: Tl Jambe
@@ -220,3 +214,9 @@
   district: Kota Bekasi
   province: Jawa Barat
   company: PT Karya Jasa Lestari
+- street: Jl Raya Jakarta-Bogor KM48
+  ward: Nanggewer
+  subdistrict: Cibinong
+  district: Kab Bogor
+  province: Jabar
+  company: Alfa Century II
